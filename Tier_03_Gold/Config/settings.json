@@ -1,0 +1,6 @@
+{
+  "watch_interval": 5,
+  "log_level": "DEBUG",
+  "analytics_enabled": true,
+  "vault_path": "../Obsidian_Vault"
+}

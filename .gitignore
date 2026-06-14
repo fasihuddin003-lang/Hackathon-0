@@ -1,0 +1,65 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+.env.*
+*.key
+api_keys.json
+
+# Auth & Credentials
+token.pickle
+credentials.json
+oauth_token.json
+
+# WhatsApp Session
+whatsapp_state.json
+whatsapp_profile/
+whatsapp_profile_dev/
+
+# AI Employee Drafts
+drafts/
+
+# Reports & Charts
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+analytics_chart.png
+*.csv
+reports/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright_browsers/
+
+# Downloads & temp
+Downloads/
+
+# Obsidian Vault (user content)
+**/Obsidian_Vault/
+
+# Config backups
+*.bak
+*.backup

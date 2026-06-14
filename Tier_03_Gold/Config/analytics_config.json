@@ -1,0 +1,6 @@
+{
+  "data_sources": ["email", "slack", "filesystem"],
+  "report_format": "markdown",
+  "visualization_engine": "matplotlib",
+  "schedule": "daily"
+}

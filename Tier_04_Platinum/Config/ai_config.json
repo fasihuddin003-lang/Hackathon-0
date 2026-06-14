@@ -1,0 +1,8 @@
+{
+  "llm_provider": "openai",
+  "model": "gpt-4",
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "auto_reply_enabled": true,
+  "summary_enabled": true
+}

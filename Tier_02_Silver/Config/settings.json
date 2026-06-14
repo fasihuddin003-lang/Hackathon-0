@@ -1,0 +1,5 @@
+{
+  "watch_interval": 10,
+  "log_level": "INFO",
+  "vault_path": "../Obsidian_Vault"
+}
